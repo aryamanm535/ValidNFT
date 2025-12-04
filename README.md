@@ -1,8 +1,8 @@
-# 📘 ValidNFT Documentation
+# ValidNFT Documentation
 
 ## BACKEND (API) DOCUMENTATION
 
-### 🔧 Configuration & Setup
+### Configuration & Setup
 #### 1. `package.json`
 - Defines dependencies like `express`, `mongoose`, `dotenv`, etc.
 - Project name updated from **"XDC NFT"** ➡️ **"ValidNFT"**.
@@ -77,7 +77,7 @@ module.exports = {
 - **`public/logo.svg`** → New branding logo
 - **`README.md` and `/docs/`** → Updated documentation  
 
-👉 **Databases cleared** for clean deployment.
+**Databases cleared** for clean deployment.
 
 ---
 
@@ -215,15 +215,15 @@ contract.methods.mint(tokenURI, royaltyReceiver, royaltyFeeInBips, priceInWei)
 
 ## RECOMMENDATIONS
 
-### 🔒 Security
+### Security
 - Restrict `mint()` (admin/onlyOwner optional)  
 - Validate `royaltyReceiver` in frontend  
 
-### ⚡ Optimization
+### Optimization
 - Compress IPFS images before upload  
 - Dropdown for royalties (0%, 5%, 10%, etc.)  
 
-### 🧪 Testing
+### Testing
 - Test multiple devices + wallets  
 - Use [XDC Apothem Explorer](https://explorer.apothem.network) to trace transactions  
 
