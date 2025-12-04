@@ -1,0 +1,1 @@
+{"name":"Air Jordan 1","image":"https://xdcnft.infura-ipfs.io/ipfs/QmQpYxP7UsDps11dD8YqXNtAJTz7TKMea2tAZuCDH1U3S9","description":"This Token was Created in MYRIAD NFT platform"}

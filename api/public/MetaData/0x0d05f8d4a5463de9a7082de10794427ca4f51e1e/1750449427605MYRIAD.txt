@@ -1,0 +1,1 @@
+{"name":"AJ1","image":"https://xdcnft.infura-ipfs.io/ipfs/QmQNwaHRg1yTsEZMKqF9aZVEaEFpjeMt8hvqa9EnJ2FxAE","description":"This Token was Created in MYRIAD NFT platform"}
